@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CottonVision 360 🌱</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>CottonVision 360 🌱</h1>
+  <nav>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#ciclo">Ciclo do Algodão</a>
+    <a href="#lucro">Simulador de Lucro</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>O Algodão na Palma da Sua Mão</h2>
+  <p>Descubra o ciclo, o momento ideal de colheita e simule seu lucro.</p>
+</section>
+
+<section id="ciclo" class="card-section">
+  <h2>Ciclo do Algodão</h2>
+  <label for="plantio">Data de Plantio:</label>
+  <input type="date" id="plantio">
+  <button onclick="calcularCiclo()">Calcular Ciclo</button>
+  <div id="resultadoCiclo"></div>
+</section>
+
+<section id="lucro" class="card-section">
+  <h2>Simulador de Lucro</h2>
+  <label>Área plantada (hectares):</label>
+  <input type="number" id="area" placeholder="Ex: 10">
+  <label>Produção esperada (arrobas/ha):</label>
+  <input type="number" id="producao" placeholder="Ex: 25">
+  <label>Preço atual da arroba (R$):</label>
+  <input type="number" id="preco" placeholder="Ex: 150">
+  <button onclick="calcularLucro()">Simular Lucro</button>
+  <div id="resultadoLucro"></div>
+</section>
+
+<section id="dashboard" class="card-section">
+  <h2>Dashboard</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>🌱 Fase Atual</h3>
+      <p id="faseAtual">Preencha a data de plantio acima</p>
+    </div>
+    <div class="card">
+      <h3>📅 Dias para Colheita</h3>
+      <p id="diasColheita">--</p>
+    </div>
+    <div class="card">
+      <h3>💰 Lucro Estimado</h3>
+      <p id="lucroEstimado">--</p>
+    </div>
+  </div>
+</section>
+
+<section id="contato" class="card-section">
+  <h2>Contato</h2>
+  <form onsubmit="return false">
+    <input type="text" placeholder="Seu nome">
+    <input type="email" placeholder="Seu email">
+    <textarea placeholder="Mensagem"></textarea>
+    <button type="submit">Enviar</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 CottonVision 360 - Projeto Agrinho</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
